@@ -33,6 +33,7 @@ subprojects {
 
 ext {
     compileSdk = 37
+    compileSdkMinor = 1
     minSdk = 26
 
     keystore = project.hasProperty('personalKeystore') ? personalKeystore : 'x'
